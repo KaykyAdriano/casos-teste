@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Pagina de Login</title>
+    
+</head>
+<body>
+    <header>
+        <div class="cabeçalho">
+            <h1> Bem vindo !! Faça seu Login abaixo.</h1>
+        </div>
+    </header>
+
+
+ <div id="dados" class="dadosdousuario">
+    <input type="text" id="email-do-usuario" placeholder="Insira o email cadastrado">
+     <input type="text" id="senha-do-usuario" placeholder="Insira a sua senha">
+    <button class="Entrar" id="botao-entrar">Entrar</button>
+    <a href="reset.html"><button class="Esqueci-minha-senha">Esqueci minha senha</button></a>
+    <a href="criar_conta.html"><button class="criarconta">Criar a minha conta</button></a>
+</div>
+<script>
+   const botao = document.getElementById('botao-entrar')
+   const inputEmail = document.getElementById('email-do-usuario')
+   const inputSenha = document.getElementById('senha-do-usuario')
+// aqui faz o clique funcionar
+   botao.addEventListener('click', function(){
+// aqui vai verificar se o campo esta vazio
+    if(inputEmail.value === "" || inputSenha.value === ""){
+         alert('Preencha todos os campos.')
+    } else{
+       window.location.href="home.html"
+    }
+   }) 
+</script>
+    <footer>
+        <h3>Telas desenvolvidas pelo Kayky</h3>
+    </footer>
+</body>
+</html>
